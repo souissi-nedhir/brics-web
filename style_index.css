@@ -1,0 +1,366 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*tout les elements mayfoutouch width/height etc*/
+}
+
+/* global */
+body {
+    font-family: system-ui, "Segoe UI", sans-serif;
+    background: #0b1220 url("images/image1.png") no-repeat center top fixed;
+    color: #0f172a;
+    line-height: 1.6; /* espaces entre les lignes */
+}
+
+main {
+    max-width: 1100px;
+    margin: 20px auto 40px;
+    padding: 0 15px;
+}
+
+
+/* header */
+.header {
+    background: linear-gradient(135deg, rgba(15,23,42,0.95), rgba(37,99,235,0.9));/*degredation diagonal*/
+    color: white;
+    padding: 25px 15px 35px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    position: relative;
+}
+
+/* */
+
+/* tarki7 logo w text */
+.header-left {
+    display: flex; /* bch nraka7 les elements enfants fi ligne horizontalement*/
+    gap: 15px;
+}
+
+.logo {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.header-text h1 {
+    font-size: 2rem; /* double taille par default te3 balise */
+    letter-spacing: 2px;
+    
+}
+
+.sous-titre {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.header-banner {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    opacity: 0.9;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    
+}
+
+/*flags */
+.header-flags {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    display: flex;
+    gap: 14px;
+}
+
+.header-flags img {
+    width: 26px;
+    height: 18px;
+    border-radius: 3px;
+    object-fit: cover;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.35);
+    opacity: 0.92;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.header-flags img:hover {
+    transform: scale(1.15);
+    opacity: 1;
+}
+
+/*links des pages*/
+.nav {
+    position: sticky;
+    top: 0;
+    background: rgba(15,23,42,0.95);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    
+    
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px ;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #e5e7eb;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    transition: 0.2s;
+}
+
+.nav a:hover {
+    background: white;
+    color: #0f172a;
+}
+
+.nav .active {
+    background: #2563eb;
+    border: 1px solid #60a5fa;
+}
+
+/* sections */
+.sections {
+    background: white;
+    margin-top: 25px;
+    padding: 25px 20px;
+    border-radius: 15px;
+}
+
+.titre-section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+#presentation p:first-of-type::first-letter {
+    font-size: 2.6rem;
+    font-weight: bold;
+    float: left;
+    line-height: 1;
+    padding-right: 6px;
+    color: #1d4ed8;
+}
+
+.intro {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+/*article (texte + chiffres)*/
+.articlee {
+    display: flex;
+    flex-wrap: wrap; /* bch les elements yarj3o lil ligne ken blasa kafetch */
+    gap: 20px;
+}
+/*text de l'article*/
+.texte {
+    flex: 2 1 260px; /* 2 bch yekho double l'espace te3 element fait li ando 1 
+    1 cuz l'element ynajm y reuidre 
+    260 taille initial 9bal reduire
+    */
+}
+
+.texte h3 {
+    font-size: 1.11rem;
+    margin-bottom: 10px;
+}
+
+.texte ul {
+    margin-left: 18px;
+}
+
+/*chiffres*/
+.faits {
+    flex: 1 1 230px;
+    background: #eaf2ff;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #c7dcff;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+    font-size: 0.9rem;
+}
+
+.faits h3 {
+    margin-bottom: 10px;
+}
+
+.faits ul {
+    list-style: none; 
+}
+
+.nombre {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #1d4ed8;
+}
+
+.note {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+/* tableau */
+.table-container {
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #1d4ed8;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:nth-child(even) {
+    background: #eff6ff;
+}
+
+tbody tr:hover {
+    background: #dbeafe;
+}
+
+/* detailles des periodes */
+.timeline-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.periode {
+    background: #f9fafb;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.periode h3 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+/* footer */
+.footer {
+    background: #0f172a;
+    color: #e5e7eb;
+    margin-top: 40px;
+    padding: 25px 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.footer-col {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 25px;
+    margin-bottom: 15px;
+    font-size: 0.9rem
+}
+
+.footer-col div {
+    min-width: 210px;
+}
+
+.footer-col a {
+    color: #bfdbfe;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-bas {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #e5e7eb;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: rgba(15, 23, 42, 0.9);
+    font-family: Arial, sans-serif;
+}
+@media (max-width: 768px) {
+    /* Branding : empile les éléments */
+    .branding {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    /* Mise en page : empile les sections */
+    .mise-en-page {
+        flex-direction: column;
+    }
+
+    /* Mots-clés : place l'aside avant le contenu */
+    .aside-motscles {
+        order: -1;
+        flex: 1 1 100%;
+    }
+
+    /* Vidéo : ajuste la taille */
+    .bloc-video iframe {
+        min-height: 220px;
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    /* Section : ajuste l'espace */
+    .sectionn {
+        padding: 16px;
+        margin-bottom: 20px;
+    }
+
+    /* Images : rend les images réactives */
+    .image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Table : ajuste la taille des cellules */
+    .sectionn thead {
+        font-size: 1rem;
+    }
+
+    .sectionn td,
+    .sectionn th {
+        padding: 10px;
+    }
+
+    /* Footer : empile les éléments */
+    .col-footer {
+        flex-direction: column;
+    }
+
+    /* Footer : ajuste les liens */
+    .footer a {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+
+    /* Navigation : empile les liens */
+    .sec-nav ul {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    /* Navigation : ajuste les liens */
+    .sec-nav a {
+        font-size: 1rem;
+        padding: 10px 12px;
+    }
+}
