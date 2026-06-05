@@ -13,8 +13,3 @@ Le site est composé de plusieurs pages HTML :
 ## Technologies utilisées
 - HTML5
 - CSS3 (`style_index.css` et `style_pages.css`)
-
-## Auteurs
-Projet pédagogique réalisé par :
-- Nedhir Souissi
-- Mahdi Hamrouni
